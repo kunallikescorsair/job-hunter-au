@@ -1,29 +1,5 @@
 [
   {
-    "title": "Integration Engineer",
-    "company": "Xero",
-    "url": "https://au.indeed.com/viewjob?jk=d835456881aea47f",
-    "scraped_at": "2026-08-28T15:47:52.156088"
-  },
-  {
-    "title": "Embedded Software Engineer",
-    "company": "Advanced Navigation",
-    "url": "https://au.indeed.com/viewjob?jk=7426ab85f8e13160",
-    "scraped_at": "2026-08-28T15:47:52.156826"
-  },
-  {
-    "title": "Business Intelligence Analyst | Delivery Optimisation",
-    "company": "Transgrid",
-    "url": "https://au.indeed.com/viewjob?jk=d57ded752975b6ef",
-    "scraped_at": "2026-08-28T15:47:52.159515"
-  },
-  {
-    "title": "Sales Performance & Insights Analyst",
-    "company": "CoStar Group",
-    "url": "https://au.indeed.com/viewjob?jk=69623ad7d6912971",
-    "scraped_at": "2026-08-28T15:47:52.160496"
-  },
-  {
     "title": "Technical Business Analyst",
     "company": "Transport for NSW",
     "url": "https://au.indeed.com/viewjob?jk=429e4297f6f20e12",
@@ -5998,5 +5974,29 @@
     "company": "Blacktown City Council",
     "url": "https://au.indeed.com/viewjob?jk=2853accdf77f5762",
     "scraped_at": "2026-11-27T23:49:59.318828"
+  },
+  {
+    "title": "Lead Product Owner - Agentic AI",
+    "company": "Westpac Group",
+    "url": "https://au.indeed.com/viewjob?jk=d37bd15ddb047327",
+    "scraped_at": "2026-11-30T05:10:04.421546"
+  },
+  {
+    "title": "Data Modeler",
+    "company": "Cognizant",
+    "url": "https://au.indeed.com/viewjob?jk=dbd2089bf8bb2c60",
+    "scraped_at": "2026-11-30T05:10:04.429978"
+  },
+  {
+    "title": "Data & AI Product Analyst",
+    "company": "Downer Group",
+    "url": "https://au.indeed.com/viewjob?jk=486c2bc7d2ca24ce",
+    "scraped_at": "2026-11-30T05:10:04.432123"
+  },
+  {
+    "title": "Graduate Mechanical Engineer",
+    "company": "Vertiv",
+    "url": "https://au.indeed.com/viewjob?jk=19c012bb880cdc88",
+    "scraped_at": "2026-11-30T05:10:04.437907"
   }
 ]
