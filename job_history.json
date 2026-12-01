@@ -1,47 +1,5 @@
 [
   {
-    "title": "Digital Optimisation Manager",
-    "company": "Commonwealth Bank of Australia",
-    "url": "https://au.indeed.com/viewjob?jk=9857a29be6674bce",
-    "scraped_at": "2026-08-28T15:47:52.169448"
-  },
-  {
-    "title": "Investment Analyst, Retirement Strategy",
-    "company": "Aware Super",
-    "url": "https://au.indeed.com/viewjob?jk=1d50e991a7d080ac",
-    "scraped_at": "2026-08-28T15:47:52.171276"
-  },
-  {
-    "title": "Ratings Associate, Structured Finance",
-    "company": "Moody's",
-    "url": "https://au.indeed.com/viewjob?jk=2754c4e080c5d015",
-    "scraped_at": "2026-08-28T15:47:52.172997"
-  },
-  {
-    "title": "Associate Incident Responder - CSIRT",
-    "company": "Salesforce",
-    "url": "https://au.indeed.com/viewjob?jk=679eab9ff01c2d99",
-    "scraped_at": "2026-08-28T15:47:52.173990"
-  },
-  {
-    "title": "React Native Mobile Developer",
-    "company": "FinXL",
-    "url": "https://au.indeed.com/viewjob?jk=fc5cefc0571ec7b6",
-    "scraped_at": "2026-08-28T15:47:52.180292"
-  },
-  {
-    "title": "Data Scientist",
-    "company": "Woolworths Group Limited",
-    "url": "https://au.indeed.com/viewjob?jk=35c9b7ece42e42d9",
-    "scraped_at": "2026-08-29T00:15:36.191356"
-  },
-  {
-    "title": "Expressions of Interest | Credit Risk Opportunities",
-    "company": "ING",
-    "url": "https://au.indeed.com/viewjob?jk=73a7a945e276df30",
-    "scraped_at": "2026-08-29T00:15:36.202625"
-  },
-  {
     "title": "Technical Business Analyst ? Appian Workflow (Banking)",
     "company": "Persistent Systems",
     "url": "https://au.indeed.com/viewjob?jk=c17a92e392a6b5ba",
@@ -5998,5 +5956,47 @@
     "company": "Endeavour Group",
     "url": "https://au.indeed.com/viewjob?jk=c99dc88cbdbcee82",
     "scraped_at": "2026-11-30T20:38:45.161355"
+  },
+  {
+    "title": "Data Scientist",
+    "company": "TPG Telecom",
+    "url": "https://au.indeed.com/viewjob?jk=bff7c104829a6c39",
+    "scraped_at": "2026-12-01T13:04:42.022596"
+  },
+  {
+    "title": "Software Engineer (Mid-Level), AI",
+    "company": "Nuix",
+    "url": "https://au.indeed.com/viewjob?jk=47d7de13ffa837cb",
+    "scraped_at": "2026-12-01T13:04:42.034356"
+  },
+  {
+    "title": "Graduate Software Engineer",
+    "company": "Neara",
+    "url": "https://au.indeed.com/viewjob?jk=42c11eca4b4dd832",
+    "scraped_at": "2026-12-01T13:04:42.036051"
+  },
+  {
+    "title": "Applied AI Engineer, Proof of Values, Neurips APAC",
+    "company": "Mistral AI",
+    "url": "https://au.indeed.com/viewjob?jk=a0d5387b9f660598",
+    "scraped_at": "2026-12-01T13:04:42.038113"
+  },
+  {
+    "title": "Solar Module Engineer",
+    "company": "Extraterrestrial Power",
+    "url": "https://au.indeed.com/viewjob?jk=1d0608f4377089df",
+    "scraped_at": "2026-12-01T13:04:42.045010"
+  },
+  {
+    "title": "Capital Analyst",
+    "company": "Munich Re",
+    "url": "https://au.indeed.com/viewjob?jk=0036c2ee3b24ee47",
+    "scraped_at": "2026-12-01T13:04:42.049836"
+  },
+  {
+    "title": "Analyst",
+    "company": "Boral",
+    "url": "https://au.indeed.com/viewjob?jk=40ab39733fbe4f9c",
+    "scraped_at": "2026-12-01T13:04:42.051670"
   }
 ]
