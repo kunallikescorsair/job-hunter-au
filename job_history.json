@@ -1,95 +1,5 @@
 [
   {
-    "title": "Technical Business Analyst ? Appian Workflow (Banking)",
-    "company": "Persistent Systems",
-    "url": "https://au.indeed.com/viewjob?jk=c17a92e392a6b5ba",
-    "scraped_at": "2026-08-29T10:35:27.803054"
-  },
-  {
-    "title": "GEN AI Engineer",
-    "company": "Infosys",
-    "url": "https://au.indeed.com/viewjob?jk=13c1cf7488f9d8b1",
-    "scraped_at": "2026-08-29T10:35:27.810759"
-  },
-  {
-    "title": "Machine Learning Engineer (LLM/VLM) - Trust and Safety (Australia)",
-    "company": "TikTok",
-    "url": "https://au.indeed.com/viewjob?jk=e4e8b41351fc915d",
-    "scraped_at": "2026-08-29T10:35:27.811836"
-  },
-  {
-    "title": "Machine Learning Engineer",
-    "company": "Timescapes",
-    "url": "https://au.indeed.com/viewjob?jk=f12ed93e214d0ed9",
-    "scraped_at": "2026-08-29T19:04:16.419910"
-  },
-  {
-    "title": "Machine Learning Engineer / Data Scientist",
-    "company": "The Argyle Network",
-    "url": "https://au.indeed.com/viewjob?jk=e84c59ec19ca12b4",
-    "scraped_at": "2026-08-29T19:04:16.420535"
-  },
-  {
-    "title": "Machine Learning Engineer - Capital Investment - Data & AI - Sydney",
-    "company": "The Argyle Network",
-    "url": "https://au.indeed.com/viewjob?jk=38cb58755a7f98bc",
-    "scraped_at": "2026-08-29T19:04:16.420881"
-  },
-  {
-    "title": "Test Analyst",
-    "company": "Harvey Norman",
-    "url": "https://au.indeed.com/viewjob?jk=218d257e898cd1ce",
-    "scraped_at": "2026-08-29T19:04:16.439122"
-  },
-  {
-    "title": "Growth (Analyst, Junior)",
-    "company": "CoreFlow",
-    "url": "https://au.indeed.com/viewjob?jk=27fbfe3174ec6ef8",
-    "scraped_at": "2026-08-29T19:04:16.439816"
-  },
-  {
-    "title": "Graduate - Data Engineer",
-    "company": "Whitehaven Coal",
-    "url": "https://au.indeed.com/viewjob?jk=11549022c1f4c486",
-    "scraped_at": "2026-08-29T19:04:16.446814"
-  },
-  {
-    "title": "Graduate Data Analyst",
-    "company": "Superloop",
-    "url": "https://au.indeed.com/viewjob?jk=c40d7d2a6e70657c",
-    "scraped_at": "2026-08-29T19:04:16.447538"
-  },
-  {
-    "title": "AI Engineer",
-    "company": "Accenture",
-    "url": "https://au.indeed.com/viewjob?jk=0418a0d0ed289544",
-    "scraped_at": "2026-08-29T22:07:46.385753"
-  },
-  {
-    "title": "PMO Analyst",
-    "company": "Dnata",
-    "url": "https://au.indeed.com/viewjob?jk=13039bb6b9c7791a",
-    "scraped_at": "2026-08-29T22:07:46.394695"
-  },
-  {
-    "title": "Product Owner \u2013 Commodities, Trade & Transition",
-    "company": "Westpac Group",
-    "url": "https://au.indeed.com/viewjob?jk=cdec63614c6479a5",
-    "scraped_at": "2026-08-30T09:36:10.184173"
-  },
-  {
-    "title": "Technology Business Analyst (12 month Secondment/Max Term Role)",
-    "company": "Westpac Group",
-    "url": "https://au.indeed.com/viewjob?jk=165c1b284ad86359",
-    "scraped_at": "2026-08-30T09:36:10.190565"
-  },
-  {
-    "title": "Lead Frontend Engineer",
-    "company": "Macquarie Group",
-    "url": "https://au.indeed.com/viewjob?jk=2d106c644009e5f2",
-    "scraped_at": "2026-08-30T22:14:32.126424"
-  },
-  {
     "title": "Junior Automation Test Analyst",
     "company": "MACS Technologies Pty Ltd",
     "url": "https://au.indeed.com/viewjob?jk=1d58a8fcfe7fa6ca",
@@ -5998,5 +5908,95 @@
     "company": "Boral",
     "url": "https://au.indeed.com/viewjob?jk=40ab39733fbe4f9c",
     "scraped_at": "2026-12-01T13:04:42.051670"
+  },
+  {
+    "title": "Data Analytics",
+    "company": "Ferring Pharmaceuticals, Inc.",
+    "url": "https://au.indeed.com/viewjob?jk=519e8564e91d6cc1",
+    "scraped_at": "2026-12-02T13:23:16.550849"
+  },
+  {
+    "title": "Data Scientist",
+    "company": "TPG Telecom",
+    "url": "https://au.indeed.com/viewjob?jk=c44dc79a529b336d",
+    "scraped_at": "2026-12-02T13:23:16.551239"
+  },
+  {
+    "title": "Data Engineer",
+    "company": "TPG Telecom",
+    "url": "https://au.indeed.com/viewjob?jk=b157fec466b46663",
+    "scraped_at": "2026-12-02T13:23:16.558592"
+  },
+  {
+    "title": "Data and AI Platform Engineer",
+    "company": "Westpac Group",
+    "url": "https://au.indeed.com/viewjob?jk=cefed4defb4a553e",
+    "scraped_at": "2026-12-02T13:23:16.559389"
+  },
+  {
+    "title": "Gcp Ai/ml Engineer",
+    "company": "Tata Consultancy Services (TCS)",
+    "url": "https://au.indeed.com/viewjob?jk=c81741e3f49bc26e",
+    "scraped_at": "2026-12-02T13:23:16.559541"
+  },
+  {
+    "title": "Sr Full Stack Engineer (Ai, Llm & Intelligent Document Processing)",
+    "company": "Tata Consultancy Services (TCS)",
+    "url": "https://au.indeed.com/viewjob?jk=c9e3714f17917d30",
+    "scraped_at": "2026-12-02T13:23:16.559855"
+  },
+  {
+    "title": "Data Analyst",
+    "company": "Endeavour Group",
+    "url": "https://au.indeed.com/viewjob?jk=c0d1f813b124b210",
+    "scraped_at": "2026-12-02T13:23:16.563956"
+  },
+  {
+    "title": "Bi Engineer",
+    "company": "Tata Consultancy Services (TCS)",
+    "url": "https://au.indeed.com/viewjob?jk=3e18c2339f18e71c",
+    "scraped_at": "2026-12-02T13:23:16.565815"
+  },
+  {
+    "title": "BI Data Engineer",
+    "company": "Transport for NSW",
+    "url": "https://au.indeed.com/viewjob?jk=06df367ac75d5765",
+    "scraped_at": "2026-12-02T13:23:16.566361"
+  },
+  {
+    "title": "Data Engineer",
+    "company": "Tata Consultancy Services (TCS)",
+    "url": "https://au.indeed.com/viewjob?jk=45ad984d29f2aa6a",
+    "scraped_at": "2026-12-02T13:23:16.566844"
+  },
+  {
+    "title": "Data Engineer - Azure",
+    "company": "Rabobank",
+    "url": "https://au.indeed.com/viewjob?jk=c850e8704cbe2a37",
+    "scraped_at": "2026-12-02T13:23:16.569895"
+  },
+  {
+    "title": "Dayforce Integration Developer",
+    "company": "Tata Consultancy Services (TCS)",
+    "url": "https://au.indeed.com/viewjob?jk=63cee40bd6c4fbaa",
+    "scraped_at": "2026-12-02T13:23:16.570130"
+  },
+  {
+    "title": "Forward Deployed AI Engineer",
+    "company": "REST",
+    "url": "https://au.indeed.com/viewjob?jk=1bd49b0419819584",
+    "scraped_at": "2026-12-02T13:23:16.570945"
+  },
+  {
+    "title": "Ai Fullstack Engineer",
+    "company": "Tata Consultancy Services (TCS)",
+    "url": "https://au.indeed.com/viewjob?jk=ff5f89dc559f72c1",
+    "scraped_at": "2026-12-02T13:23:16.571202"
+  },
+  {
+    "title": "Ai Developer",
+    "company": "Tata Consultancy Services (TCS)",
+    "url": "https://au.indeed.com/viewjob?jk=0fc05984fbcd5aec",
+    "scraped_at": "2026-12-02T13:23:16.571474"
   }
 ]
