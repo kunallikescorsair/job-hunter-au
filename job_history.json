@@ -1,77 +1,5 @@
 [
   {
-    "title": "Junior Automation Test Analyst",
-    "company": "MACS Technologies Pty Ltd",
-    "url": "https://au.indeed.com/viewjob?jk=1d58a8fcfe7fa6ca",
-    "scraped_at": "2026-08-30T22:14:32.133098"
-  },
-  {
-    "title": "Data & AI Consultant",
-    "company": "ASI Solutions",
-    "url": "https://au.indeed.com/viewjob?jk=fa3cc560d151e330",
-    "scraped_at": "2026-08-31T02:22:50.962932"
-  },
-  {
-    "title": "Assembly Technician - Coil Winding",
-    "company": "Advanced Navigation",
-    "url": "https://au.indeed.com/viewjob?jk=6a4aca8ec68e406f",
-    "scraped_at": "2026-08-31T02:22:50.963523"
-  },
-  {
-    "title": "Product Manager - Growth",
-    "company": "Corto Pty Ltd",
-    "url": "https://au.indeed.com/viewjob?jk=af0b21935d4581cc",
-    "scraped_at": "2026-08-31T02:22:50.973465"
-  },
-  {
-    "title": "Card Fraud Analytics Analyst",
-    "company": "Commonwealth Bank of Australia",
-    "url": "https://au.indeed.com/viewjob?jk=468480cf5ac382c7",
-    "scraped_at": "2026-08-31T10:16:15.903279"
-  },
-  {
-    "title": "Data Scientist",
-    "company": "Amazon.com",
-    "url": "https://au.indeed.com/viewjob?jk=61c0f73ab8d829bb",
-    "scraped_at": "2026-08-31T10:16:15.904685"
-  },
-  {
-    "title": "Data Scientist (Product)",
-    "company": "CoreFlow",
-    "url": "https://au.indeed.com/viewjob?jk=4b8eb28745d5844a",
-    "scraped_at": "2026-08-31T10:16:15.908783"
-  },
-  {
-    "title": "Data Engineer",
-    "company": "Optus",
-    "url": "https://au.indeed.com/viewjob?jk=516adb7b42e2ce2a",
-    "scraped_at": "2026-08-31T10:16:15.909515"
-  },
-  {
-    "title": "Full Stack Agentic Engineer",
-    "company": "1QLabs",
-    "url": "https://au.indeed.com/viewjob?jk=b4ebe2279566c2d3",
-    "scraped_at": "2026-08-31T10:16:15.917407"
-  },
-  {
-    "title": "Product Design Manager",
-    "company": "Sitemate",
-    "url": "https://au.indeed.com/viewjob?jk=c2344cca4f679089",
-    "scraped_at": "2026-08-31T10:16:15.919159"
-  },
-  {
-    "title": "Assembly Technician",
-    "company": "Advanced Navigation",
-    "url": "https://au.indeed.com/viewjob?jk=d49a1b6cd7580366",
-    "scraped_at": "2026-08-31T10:16:15.919831"
-  },
-  {
-    "title": "Assembly Technician - Electronics Manufacturing",
-    "company": "Advanced Navigation",
-    "url": "https://au.indeed.com/viewjob?jk=673899cb5faf2935",
-    "scraped_at": "2026-08-31T10:16:15.920289"
-  },
-  {
     "title": "Forward Deployed Engineer",
     "company": "Australian Financial Complaints Authority",
     "url": "https://au.indeed.com/viewjob?jk=5f97cb2f40a86e4f",
@@ -5998,5 +5926,77 @@
     "company": "Tata Consultancy Services (TCS)",
     "url": "https://au.indeed.com/viewjob?jk=0fc05984fbcd5aec",
     "scraped_at": "2026-12-02T13:23:16.571474"
+  },
+  {
+    "title": "Statistical Data Scientist",
+    "company": "ALDI",
+    "url": "https://au.indeed.com/viewjob?jk=83a09e14e756d34c",
+    "scraped_at": "2026-12-03T17:39:25.773640"
+  },
+  {
+    "title": "Machine Learning Engineer (LLM/VLM) - Trust and Safety (Australia)",
+    "company": "TikTok",
+    "url": "https://au.indeed.com/viewjob?jk=e4e8b41351fc915d",
+    "scraped_at": "2026-12-03T17:39:25.775409"
+  },
+  {
+    "title": "AI Scientist - Home Lending",
+    "company": "Westpac Group",
+    "url": "https://au.indeed.com/viewjob?jk=9fc289b67a766ee0",
+    "scraped_at": "2026-12-03T17:39:25.776404"
+  },
+  {
+    "title": "Security Analyst",
+    "company": "Rich Data Co",
+    "url": "https://au.indeed.com/viewjob?jk=522f92a4b2c1c548",
+    "scraped_at": "2026-12-03T17:39:25.785142"
+  },
+  {
+    "title": "GEN AI Engineer",
+    "company": "Infosys",
+    "url": "https://au.indeed.com/viewjob?jk=13c1cf7488f9d8b1",
+    "scraped_at": "2026-12-03T17:39:25.788839"
+  },
+  {
+    "title": "Machine Learning Engineer / Data Scientist",
+    "company": "The Argyle Network",
+    "url": "https://au.indeed.com/viewjob?jk=e84c59ec19ca12b4",
+    "scraped_at": "2026-12-03T17:39:25.790502"
+  },
+  {
+    "title": "AI Engineer",
+    "company": "Accenture",
+    "url": "https://au.indeed.com/viewjob?jk=0418a0d0ed289544",
+    "scraped_at": "2026-12-03T17:39:25.791047"
+  },
+  {
+    "title": "Network Engineer",
+    "company": "Cloudflare",
+    "url": "https://au.indeed.com/viewjob?jk=14dd4bfcc4c04511",
+    "scraped_at": "2026-12-03T17:39:25.794046"
+  },
+  {
+    "title": "CRM Analyst - Client Intelligence",
+    "company": "Macquarie Group",
+    "url": "https://au.indeed.com/viewjob?jk=135dcc28a9ce8eed",
+    "scraped_at": "2026-12-03T17:39:25.801808"
+  },
+  {
+    "title": "Graduate Engineer",
+    "company": "Johnson Controls",
+    "url": "https://au.indeed.com/viewjob?jk=c81695584d4e0071",
+    "scraped_at": "2026-12-03T17:39:25.805316"
+  },
+  {
+    "title": ".Net Engineer",
+    "company": "Tata Consultancy Services (TCS)",
+    "url": "https://au.indeed.com/viewjob?jk=077f251621bbc42b",
+    "scraped_at": "2026-12-03T17:39:25.806928"
+  },
+  {
+    "title": "Data Center Technical Operations Engineer",
+    "company": "Amazon.com",
+    "url": "https://au.indeed.com/viewjob?jk=b782183ebfa89369",
+    "scraped_at": "2026-12-03T17:39:25.809045"
   }
 ]
