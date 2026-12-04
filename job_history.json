@@ -1,11 +1,5 @@
 [
   {
-    "title": "Full Stack Software Engineer - Agentic AI",
-    "company": "NinjaTech AI",
-    "url": "https://au.indeed.com/viewjob?jk=9c648ae7db17f77f",
-    "scraped_at": "2026-08-31T18:27:09.990520"
-  },
-  {
     "title": "Binance Accelerator Program - Applied AI Agent Engineer (Fully Remote)",
     "company": "Binance",
     "url": "https://au.indeed.com/viewjob?jk=96f7175c2adf2db7",
@@ -5998,5 +5992,11 @@
     "company": "Sicona Battery Technologies",
     "url": "https://au.indeed.com/viewjob?jk=57a859eafa2329be",
     "scraped_at": "2026-12-04T10:02:40.176151"
+  },
+  {
+    "title": "Network Deployment Engineer - APJC",
+    "company": "Cloudflare",
+    "url": "https://au.indeed.com/viewjob?jk=11596a97d96e7feb",
+    "scraped_at": "2026-12-04T20:05:20.681185"
   }
 ]
