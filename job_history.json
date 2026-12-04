@@ -1,35 +1,5 @@
 [
   {
-    "title": "Forward Deployed Engineer",
-    "company": "Australian Financial Complaints Authority",
-    "url": "https://au.indeed.com/viewjob?jk=5f97cb2f40a86e4f",
-    "scraped_at": "2026-08-31T10:16:15.923448"
-  },
-  {
-    "title": "Network Deployment Engineer - APJC",
-    "company": "Cloudflare",
-    "url": "https://au.indeed.com/viewjob?jk=11596a97d96e7feb",
-    "scraped_at": "2026-08-31T10:16:15.925022"
-  },
-  {
-    "title": "Data Analyst",
-    "company": "NSW Government",
-    "url": "https://au.indeed.com/viewjob?jk=a7d60a8a4356dd65",
-    "scraped_at": "2026-08-31T10:16:15.927477"
-  },
-  {
-    "title": "Commercial Support Analyst",
-    "company": "Circana",
-    "url": "https://au.indeed.com/viewjob?jk=85cfe98b3e336002",
-    "scraped_at": "2026-08-31T10:16:15.928953"
-  },
-  {
-    "title": "Commercial Support Analyst",
-    "company": "Circana Australia",
-    "url": "https://au.indeed.com/viewjob?jk=933c53c452f2f1f5",
-    "scraped_at": "2026-08-31T10:16:15.934902"
-  },
-  {
     "title": "Full Stack Software Engineer - Agentic AI",
     "company": "NinjaTech AI",
     "url": "https://au.indeed.com/viewjob?jk=9c648ae7db17f77f",
@@ -5998,5 +5968,35 @@
     "company": "Amazon.com",
     "url": "https://au.indeed.com/viewjob?jk=b782183ebfa89369",
     "scraped_at": "2026-12-03T17:39:25.809045"
+  },
+  {
+    "title": "Machine Learning Engineer",
+    "company": "NEOEN",
+    "url": "https://au.indeed.com/viewjob?jk=d6d7c9c2c963c455",
+    "scraped_at": "2026-12-04T10:02:40.168826"
+  },
+  {
+    "title": "AI Engineer \u2013 GenAI",
+    "company": "Duxxel",
+    "url": "https://au.indeed.com/viewjob?jk=fc585bf478df8d5b",
+    "scraped_at": "2026-12-04T10:02:40.171781"
+  },
+  {
+    "title": "Software Engineer",
+    "company": "Talisman Solutions",
+    "url": "https://au.indeed.com/viewjob?jk=768bccde5c79f19c",
+    "scraped_at": "2026-12-04T10:02:40.172826"
+  },
+  {
+    "title": "Software Engineer",
+    "company": "Dipole Consulting Group Pty Ltd",
+    "url": "https://au.indeed.com/viewjob?jk=d78cf805c60de126",
+    "scraped_at": "2026-12-04T10:02:40.173355"
+  },
+  {
+    "title": "Process Engineer",
+    "company": "Sicona Battery Technologies",
+    "url": "https://au.indeed.com/viewjob?jk=57a859eafa2329be",
+    "scraped_at": "2026-12-04T10:02:40.176151"
   }
 ]
