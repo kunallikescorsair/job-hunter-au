@@ -1,35 +1,5 @@
 [
   {
-    "title": "Project Manager",
-    "company": "Eaton",
-    "url": "https://au.indeed.com/viewjob?jk=030bd1fb577cac45",
-    "scraped_at": "2026-08-31T18:27:10.000136"
-  },
-  {
-    "title": "Fraud & Scams Monitoring Analyst",
-    "company": "Rabobank",
-    "url": "https://au.indeed.com/viewjob?jk=a34075f71d009b63",
-    "scraped_at": "2026-08-31T18:27:10.002224"
-  },
-  {
-    "title": "Software Engineer, Automated Calibration Services",
-    "company": "Silicon Quantum Computing",
-    "url": "https://au.indeed.com/viewjob?jk=f7e401472527099d",
-    "scraped_at": "2026-09-01T09:00:50.170890"
-  },
-  {
-    "title": "ML Ops Engineer, Quantum Machine Learning",
-    "company": "Silicon Quantum Computing",
-    "url": "https://au.indeed.com/viewjob?jk=ba50fd456e88f015",
-    "scraped_at": "2026-09-01T09:00:50.171682"
-  },
-  {
-    "title": "Digital Accessibility Specialist",
-    "company": "Commonwealth Bank of Australia",
-    "url": "https://au.indeed.com/viewjob?jk=75d880724cc48bc0",
-    "scraped_at": "2026-09-01T09:00:50.178721"
-  },
-  {
     "title": "Workflow orchestration + Full-stack AI Engineer",
     "company": "Delivery Centric",
     "url": "https://au.indeed.com/viewjob?jk=e1d8d26f5512a2f6",
@@ -5998,5 +5968,35 @@
     "company": "Kaizen Global Technologies",
     "url": "https://au.indeed.com/viewjob?jk=b7f54fd3a7dde31b",
     "scraped_at": "2026-12-07T05:13:57.663929"
+  },
+  {
+    "title": "Analyst, Data & Analytics",
+    "company": "Bendigo Bank",
+    "url": "https://au.indeed.com/viewjob?jk=f4a91c27e628265b",
+    "scraped_at": "2026-12-07T21:11:10.260727"
+  },
+  {
+    "title": "Data Analyst",
+    "company": "University of Sydney",
+    "url": "https://au.indeed.com/viewjob?jk=c629b380cdf3af51",
+    "scraped_at": "2026-12-07T21:11:10.261305"
+  },
+  {
+    "title": "Performance & Insights Analyst",
+    "company": "HCF (Australia)",
+    "url": "https://au.indeed.com/viewjob?jk=ed5c16f34bb016b0",
+    "scraped_at": "2026-12-07T21:11:10.264052"
+  },
+  {
+    "title": "Graduate / Associate Consultant \u2013 AI & Transformation | Sydney",
+    "company": "ADAPTOVATE",
+    "url": "https://au.indeed.com/viewjob?jk=d3471805e09f0374",
+    "scraped_at": "2026-12-07T21:11:10.264955"
+  },
+  {
+    "title": "Developer Programmer",
+    "company": "iSEAO",
+    "url": "https://au.indeed.com/viewjob?jk=488c40ee63533b14",
+    "scraped_at": "2026-12-07T21:11:10.268266"
   }
 ]
