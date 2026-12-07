@@ -1,11 +1,5 @@
 [
   {
-    "title": "Business Analyst",
-    "company": "Property Me",
-    "url": "https://au.indeed.com/viewjob?jk=257ab99f232f4a44",
-    "scraped_at": "2026-08-31T18:27:09.999552"
-  },
-  {
     "title": "Project Manager",
     "company": "Eaton",
     "url": "https://au.indeed.com/viewjob?jk=030bd1fb577cac45",
@@ -5998,5 +5992,11 @@
     "company": "ING",
     "url": "https://au.indeed.com/viewjob?jk=df764802a98c2d83",
     "scraped_at": "2026-12-06T12:45:24.596592"
+  },
+  {
+    "title": "Data Engineer",
+    "company": "Kaizen Global Technologies",
+    "url": "https://au.indeed.com/viewjob?jk=b7f54fd3a7dde31b",
+    "scraped_at": "2026-12-07T05:13:57.663929"
   }
 ]
