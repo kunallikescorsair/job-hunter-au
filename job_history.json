@@ -1,35 +1,5 @@
 [
   {
-    "title": "Workflow orchestration + Full-stack AI Engineer",
-    "company": "Delivery Centric",
-    "url": "https://au.indeed.com/viewjob?jk=e1d8d26f5512a2f6",
-    "scraped_at": "2026-09-01T09:00:50.179001"
-  },
-  {
-    "title": "Software Engineer",
-    "company": "Employment Hero",
-    "url": "https://au.indeed.com/viewjob?jk=336d69a736dbf194",
-    "scraped_at": "2026-09-01T09:00:50.179864"
-  },
-  {
-    "title": "Machine Learning Engineer, Automated Calibration Services",
-    "company": "Silicon Quantum Computing",
-    "url": "https://au.indeed.com/viewjob?jk=b2af327301dfba7f",
-    "scraped_at": "2026-09-01T09:00:50.180806"
-  },
-  {
-    "title": "Junior Risk Analyst/Liquidity Analyst",
-    "company": "nan",
-    "url": "https://au.indeed.com/viewjob?jk=531feb021841a6e1",
-    "scraped_at": "2026-09-01T09:00:50.183758"
-  },
-  {
-    "title": "Commercial Analyst",
-    "company": "Origin Energy",
-    "url": "https://au.indeed.com/viewjob?jk=917e2751766b067e",
-    "scraped_at": "2026-09-01T09:00:50.187918"
-  },
-  {
     "title": "Pre-Contracts Analyst",
     "company": "John Holland",
     "url": "https://au.indeed.com/viewjob?jk=d29e36621c06352b",
@@ -5998,5 +5968,35 @@
     "company": "iSEAO",
     "url": "https://au.indeed.com/viewjob?jk=488c40ee63533b14",
     "scraped_at": "2026-12-07T21:11:10.268266"
+  },
+  {
+    "title": "Mining Engineer",
+    "company": "Fender geophysics",
+    "url": "https://au.indeed.com/viewjob?jk=d3cc68ecc25f3629",
+    "scraped_at": "2026-12-08T09:01:57.333979"
+  },
+  {
+    "title": "Data Controls, Evidence and Analytics Engineer",
+    "company": "Westpac Group",
+    "url": "https://au.indeed.com/viewjob?jk=ef83ebed328d73f7",
+    "scraped_at": "2026-12-08T09:01:57.340854"
+  },
+  {
+    "title": "Data Application Engineer",
+    "company": "Westpac Group",
+    "url": "https://au.indeed.com/viewjob?jk=c652100c780161c2",
+    "scraped_at": "2026-12-08T09:01:57.342750"
+  },
+  {
+    "title": "Lead Data Quality Platform Engineer",
+    "company": "Westpac Group",
+    "url": "https://au.indeed.com/viewjob?jk=f63aa06f16fbe072",
+    "scraped_at": "2026-12-08T09:01:57.343685"
+  },
+  {
+    "title": "Junior Electronics Engineer - Testing & Verification",
+    "company": "Micropace Pty Ltd",
+    "url": "https://au.indeed.com/viewjob?jk=906c915b071e9747",
+    "scraped_at": "2026-12-08T09:01:57.344970"
   }
 ]
