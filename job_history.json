@@ -1,11 +1,5 @@
 [
   {
-    "title": "Pre-Contracts Analyst",
-    "company": "John Holland",
-    "url": "https://au.indeed.com/viewjob?jk=d29e36621c06352b",
-    "scraped_at": "2026-09-01T09:00:50.190507"
-  },
-  {
     "title": "Associate Cloud Operations Engineer",
     "company": "Nuix",
     "url": "https://au.indeed.com/viewjob?jk=9c528f48db594357",
@@ -5998,5 +5992,11 @@
     "company": "Micropace Pty Ltd",
     "url": "https://au.indeed.com/viewjob?jk=906c915b071e9747",
     "scraped_at": "2026-12-08T09:01:57.344970"
+  },
+  {
+    "title": "Junior Software Engineer",
+    "company": "TFE HOTELS",
+    "url": "https://au.indeed.com/viewjob?jk=51ce6a90ccfe3f86",
+    "scraped_at": "2026-12-08T22:48:24.450359"
   }
 ]
