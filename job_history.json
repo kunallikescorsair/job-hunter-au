@@ -1,17 +1,5 @@
 [
   {
-    "title": "Associate Cloud Operations Engineer",
-    "company": "Nuix",
-    "url": "https://au.indeed.com/viewjob?jk=9c528f48db594357",
-    "scraped_at": "2026-09-01T09:00:50.191598"
-  },
-  {
-    "title": "Product Development Engineer (Building & Construction Products R&D)",
-    "company": "BlueScope",
-    "url": "https://au.indeed.com/viewjob?jk=10d9a18e88625d34",
-    "scraped_at": "2026-09-01T09:00:50.193237"
-  },
-  {
     "title": "Embedded Electronics Team Lead",
     "company": "Capgemini",
     "url": "https://au.indeed.com/viewjob?jk=47dfa9313fa13252",
@@ -5998,5 +5986,17 @@
     "company": "TFE HOTELS",
     "url": "https://au.indeed.com/viewjob?jk=51ce6a90ccfe3f86",
     "scraped_at": "2026-12-08T22:48:24.450359"
+  },
+  {
+    "title": "Postdoctoral Research Associate in Machine Learning Theory",
+    "company": "University of Sydney",
+    "url": "https://au.indeed.com/viewjob?jk=9e652c8166c8dc98",
+    "scraped_at": "2026-12-09T08:35:57.966780"
+  },
+  {
+    "title": "Junior Software Engineer",
+    "company": "TFE HOTELS",
+    "url": "https://au.indeed.com/viewjob?jk=ad6feb23ea7c1db0",
+    "scraped_at": "2026-12-09T08:35:57.983099"
   }
 ]
