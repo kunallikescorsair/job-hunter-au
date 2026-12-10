@@ -1,29 +1,5 @@
 [
   {
-    "title": "Automation Engineer (Payment Terminal)",
-    "company": "Cognizant",
-    "url": "https://au.indeed.com/viewjob?jk=89b58e2c1819c0da",
-    "scraped_at": "2026-09-01T15:46:36.242770"
-  },
-  {
-    "title": "Automation Engineer (Connex Payments)",
-    "company": "Cognizant",
-    "url": "https://au.indeed.com/viewjob?jk=8a54e51f5abaa122",
-    "scraped_at": "2026-09-01T15:46:36.243301"
-  },
-  {
-    "title": "Logistics Analyst",
-    "company": "Kellanova",
-    "url": "https://au.indeed.com/viewjob?jk=eae605c6ce03049f",
-    "scraped_at": "2026-09-01T15:46:36.248065"
-  },
-  {
-    "title": "Fenergo Developer",
-    "company": "Tata Consultancy Services (TCS)",
-    "url": "https://au.indeed.com/viewjob?jk=b17c9d4e0b7ecffa",
-    "scraped_at": "2026-09-01T15:46:36.261045"
-  },
-  {
     "title": "Measurement Analyst, CoE - Analytics & Operations (Sydney)",
     "company": "TikTok",
     "url": "https://au.indeed.com/viewjob?jk=fe050e2cd287f861",
@@ -5998,5 +5974,29 @@
     "company": "NinjaTech AI",
     "url": "https://au.indeed.com/viewjob?jk=9c648ae7db17f77f",
     "scraped_at": "2026-12-10T01:58:19.427047"
+  },
+  {
+    "title": "AI Scientist - Mortgage Pricing, Credit Risk and Capital",
+    "company": "Westpac Group",
+    "url": "https://au.indeed.com/viewjob?jk=9b4cf4a55cbc8abd",
+    "scraped_at": "2026-12-10T19:03:41.219479"
+  },
+  {
+    "title": "AI Scientist - Agentic AI",
+    "company": "Westpac Group",
+    "url": "https://au.indeed.com/viewjob?jk=8bf5f7ed9bdd2b1a",
+    "scraped_at": "2026-12-10T19:03:41.219975"
+  },
+  {
+    "title": "Data Engineer",
+    "company": "TPG Telecom",
+    "url": "https://au.indeed.com/viewjob?jk=a7a885074d8fc511",
+    "scraped_at": "2026-12-10T19:03:41.231136"
+  },
+  {
+    "title": "Junior Risk Analyst/Liquidity Analyst",
+    "company": "Upway Australia Pty Ltd",
+    "url": "https://au.indeed.com/viewjob?jk=d8b94d28f8c06615",
+    "scraped_at": "2026-12-10T19:03:41.234906"
   }
 ]
