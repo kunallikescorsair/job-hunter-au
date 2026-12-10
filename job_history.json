@@ -1,23 +1,5 @@
 [
   {
-    "title": "Embedded Electronics Team Lead",
-    "company": "Capgemini",
-    "url": "https://au.indeed.com/viewjob?jk=47dfa9313fa13252",
-    "scraped_at": "2026-09-01T15:46:36.232703"
-  },
-  {
-    "title": "Embedded Electronics Team Lead",
-    "company": "Capgemini",
-    "url": "https://au.indeed.com/viewjob?jk=d2a6554af1958435",
-    "scraped_at": "2026-09-01T15:46:36.233248"
-  },
-  {
-    "title": "Lead Software & AI Engineering Consultant",
-    "company": "DIUS",
-    "url": "https://au.indeed.com/viewjob?jk=7ff58f0b5c868076",
-    "scraped_at": "2026-09-01T15:46:36.234277"
-  },
-  {
     "title": "Automation Engineer (Payment Terminal)",
     "company": "Cognizant",
     "url": "https://au.indeed.com/viewjob?jk=89b58e2c1819c0da",
@@ -5998,5 +5980,23 @@
     "company": "TFE HOTELS",
     "url": "https://au.indeed.com/viewjob?jk=ad6feb23ea7c1db0",
     "scraped_at": "2026-12-09T08:35:57.983099"
+  },
+  {
+    "title": "Network Engineer",
+    "company": "Endeavour Group",
+    "url": "https://au.indeed.com/viewjob?jk=289addfc6096a55d",
+    "scraped_at": "2026-12-10T01:58:19.417418"
+  },
+  {
+    "title": "Data Engineer - 11 Month Contract",
+    "company": "CHALLENGER",
+    "url": "https://au.indeed.com/viewjob?jk=3b20c6bd9ddc4be1",
+    "scraped_at": "2026-12-10T01:58:19.425504"
+  },
+  {
+    "title": "Full Stack Software Engineer - Agentic AI",
+    "company": "NinjaTech AI",
+    "url": "https://au.indeed.com/viewjob?jk=9c648ae7db17f77f",
+    "scraped_at": "2026-12-10T01:58:19.427047"
   }
 ]
