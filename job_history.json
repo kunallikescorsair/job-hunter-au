@@ -1,29 +1,5 @@
 [
   {
-    "title": "Measurement Analyst, CoE - Analytics & Operations (Sydney)",
-    "company": "TikTok",
-    "url": "https://au.indeed.com/viewjob?jk=fe050e2cd287f861",
-    "scraped_at": "2026-09-01T19:00:35.153325"
-  },
-  {
-    "title": "Deployment Engineer",
-    "company": "Client of Xcelyst Limited",
-    "url": "https://au.indeed.com/viewjob?jk=6e43a03b04e1ded5",
-    "scraped_at": "2026-09-01T22:11:52.207704"
-  },
-  {
-    "title": "Data Scientist",
-    "company": "Buildings Alive",
-    "url": "https://au.indeed.com/viewjob?jk=ef1d71034c16e22c",
-    "scraped_at": "2026-09-02T02:00:39.661113"
-  },
-  {
-    "title": "Academy Participant - Software Engineering Bootcamp",
-    "company": "Deadly Coders",
-    "url": "https://au.indeed.com/viewjob?jk=7dcbd95a894768d2",
-    "scraped_at": "2026-09-02T02:00:39.674486"
-  },
-  {
     "title": "Technical Services Engineer",
     "company": "Ampol",
     "url": "https://au.indeed.com/viewjob?jk=64f1a1c3a9090019",
@@ -5998,5 +5974,29 @@
     "company": "Upway Australia Pty Ltd",
     "url": "https://au.indeed.com/viewjob?jk=d8b94d28f8c06615",
     "scraped_at": "2026-12-10T19:03:41.234906"
+  },
+  {
+    "title": "Software Engineer - AI Platform",
+    "company": "Cisco",
+    "url": "https://au.indeed.com/viewjob?jk=b4c304df71944e3d",
+    "scraped_at": "2026-12-11T09:55:26.885496"
+  },
+  {
+    "title": "Sales Development Representative",
+    "company": "Tines",
+    "url": "https://au.indeed.com/viewjob?jk=25a6790076a7fa1f",
+    "scraped_at": "2026-12-11T09:55:26.886865"
+  },
+  {
+    "title": "Data Engineer - freelance",
+    "company": "Monks",
+    "url": "https://au.indeed.com/viewjob?jk=597f5faf30711975",
+    "scraped_at": "2026-12-11T09:55:26.894310"
+  },
+  {
+    "title": "Forward Deployed Engineer, ANZ",
+    "company": "Telnyx",
+    "url": "https://au.indeed.com/viewjob?jk=9e34043d550d098c",
+    "scraped_at": "2026-12-11T09:55:26.897773"
   }
 ]
