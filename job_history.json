@@ -1,17 +1,5 @@
 [
   {
-    "title": "Technical Services Engineer",
-    "company": "Ampol",
-    "url": "https://au.indeed.com/viewjob?jk=64f1a1c3a9090019",
-    "scraped_at": "2026-09-02T02:00:39.675421"
-  },
-  {
-    "title": "Finance Operations Analyst - 12 Month Contract",
-    "company": "MYOB",
-    "url": "https://au.indeed.com/viewjob?jk=020eed3db2298afc",
-    "scraped_at": "2026-09-02T02:00:39.685465"
-  },
-  {
     "title": "Network Systems Infrastructure Solution Designers (Contract Opportunities)",
     "company": "The Missing Link",
     "url": "https://au.indeed.com/viewjob?jk=eef4552594944242",
@@ -5998,5 +5986,17 @@
     "company": "Telnyx",
     "url": "https://au.indeed.com/viewjob?jk=9e34043d550d098c",
     "scraped_at": "2026-12-11T09:55:26.897773"
+  },
+  {
+    "title": "Machine Learning Engineer",
+    "company": "Brumby",
+    "url": "https://au.indeed.com/viewjob?jk=de1451aac7a19c6c",
+    "scraped_at": "2026-12-12T04:47:25.806135"
+  },
+  {
+    "title": "AI Forward Deployed Engineer",
+    "company": "Genesys",
+    "url": "https://au.indeed.com/viewjob?jk=a0aeb26d8c77e53c",
+    "scraped_at": "2026-12-12T04:47:25.824776"
   }
 ]
