@@ -1,29 +1,5 @@
 [
   {
-    "title": "Talent Acquisition Partner \u2013 Engineering & Manufacturing",
-    "company": "Advanced Navigation",
-    "url": "https://au.indeed.com/viewjob?jk=6d93358ae7a51c7c",
-    "scraped_at": "2026-09-02T08:14:24.273166"
-  },
-  {
-    "title": "Trade Support Engineer",
-    "company": "AKUNA CAPITAL",
-    "url": "https://au.indeed.com/viewjob?jk=1ba75c0503d091b7",
-    "scraped_at": "2026-09-02T08:14:24.278699"
-  },
-  {
-    "title": "Expression of Interest - Cyber Data Engineers",
-    "company": "NTT DATA",
-    "url": "https://au.indeed.com/viewjob?jk=0fbdeb81f8533be9",
-    "scraped_at": "2026-09-02T08:14:24.279767"
-  },
-  {
-    "title": "Portfolio Risk & Analysis Specialist",
-    "company": "Transport for NSW",
-    "url": "https://au.indeed.com/viewjob?jk=30b9010f7ec0e41a",
-    "scraped_at": "2026-09-02T08:14:24.280818"
-  },
-  {
     "title": "Trading Strategy",
     "company": "nan",
     "url": "https://au.indeed.com/viewjob?jk=e64de07c1f24112a",
@@ -5998,5 +5974,29 @@
     "company": "Top Industrial Products PTY LTD",
     "url": "https://au.indeed.com/viewjob?jk=ac041085cfcb0e70",
     "scraped_at": "2026-12-14T02:55:41.811249"
+  },
+  {
+    "title": "Research Scientist, Generative Media and Multimodal LLM",
+    "company": "Google",
+    "url": "https://au.indeed.com/viewjob?jk=78fcd45af0834db3",
+    "scraped_at": "2026-12-14T20:12:58.860681"
+  },
+  {
+    "title": "Data and Analytics Officer",
+    "company": "NSW Government",
+    "url": "https://au.indeed.com/viewjob?jk=5f802fffec16f81d",
+    "scraped_at": "2026-12-14T20:12:58.873130"
+  },
+  {
+    "title": "Junior Laboratory Officer",
+    "company": "Vitex Pharmaceuticals",
+    "url": "https://au.indeed.com/viewjob?jk=b1be9df57417186a",
+    "scraped_at": "2026-12-14T20:12:58.874960"
+  },
+  {
+    "title": "Lead AI Engineer",
+    "company": "Excolo Partners",
+    "url": "https://au.indeed.com/viewjob?jk=2deee21f2a3b6c2d",
+    "scraped_at": "2026-12-14T20:12:58.887510"
   }
 ]
