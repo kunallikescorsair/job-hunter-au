@@ -1,35 +1,5 @@
 [
   {
-    "title": "Trading Strategy",
-    "company": "nan",
-    "url": "https://au.indeed.com/viewjob?jk=e64de07c1f24112a",
-    "scraped_at": "2026-09-02T08:14:24.281749"
-  },
-  {
-    "title": "Financial Operations Analyst",
-    "company": "ALDI",
-    "url": "https://au.indeed.com/viewjob?jk=a133436044f97e0e",
-    "scraped_at": "2026-09-02T08:14:24.285019"
-  },
-  {
-    "title": "Solutions Architect",
-    "company": "Nuix",
-    "url": "https://au.indeed.com/viewjob?jk=7f2541f84d059b63",
-    "scraped_at": "2026-09-02T08:14:24.286628"
-  },
-  {
-    "title": "Finance Operations Analyst - 12 Month Contract",
-    "company": "MYOB",
-    "url": "https://au.indeed.com/viewjob?jk=27ada8abd93607c2",
-    "scraped_at": "2026-09-02T08:14:24.287293"
-  },
-  {
-    "title": "TIPM, Network Delivery, Data Center Capacity Delivery, BaND Network Delivery, Data Center Capacity Delivery",
-    "company": "Amazon.com",
-    "url": "https://au.indeed.com/viewjob?jk=eba220a55360dc41",
-    "scraped_at": "2026-09-02T15:38:05.747363"
-  },
-  {
     "title": "Automation & Lifecycle Specialist",
     "company": "Heidi",
     "url": "https://au.indeed.com/viewjob?jk=d8b10c7525f9ed26",
@@ -5998,5 +5968,35 @@
     "company": "Excolo Partners",
     "url": "https://au.indeed.com/viewjob?jk=2deee21f2a3b6c2d",
     "scraped_at": "2026-12-14T20:12:58.887510"
+  },
+  {
+    "title": "Data Scientist",
+    "company": "Commonwealth Bank of Australia",
+    "url": "https://au.indeed.com/viewjob?jk=e11b3f315d0a9bda",
+    "scraped_at": "2026-12-15T17:39:55.864690"
+  },
+  {
+    "title": "Technical Business Analyst",
+    "company": "Dipole Consulting Group Pty Ltd",
+    "url": "https://au.indeed.com/viewjob?jk=b63b0f2b2aa33e24",
+    "scraped_at": "2026-12-15T17:39:55.881659"
+  },
+  {
+    "title": "Reporting Specialist",
+    "company": "Westpac Group",
+    "url": "https://au.indeed.com/viewjob?jk=8a4b83ee26a2f796",
+    "scraped_at": "2026-12-15T17:39:55.890591"
+  },
+  {
+    "title": "Software Engineer",
+    "company": "Amazon Web Services",
+    "url": "https://au.indeed.com/viewjob?jk=c33f0769b3332a4c",
+    "scraped_at": "2026-12-15T17:39:55.897398"
+  },
+  {
+    "title": "ICT Systems Test Engineer",
+    "company": "Edupathway",
+    "url": "https://au.indeed.com/viewjob?jk=f73b3d1a603de4cf",
+    "scraped_at": "2026-12-15T17:39:55.900955"
   }
 ]
