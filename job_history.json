@@ -1,11 +1,5 @@
 [
   {
-    "title": "Sales Enablement Manager (Armis)",
-    "company": "ServiceNow",
-    "url": "https://au.indeed.com/viewjob?jk=ad4b920e7dbf5781",
-    "scraped_at": "2026-09-02T15:38:05.751851"
-  },
-  {
     "title": "Research Analyst - Fixed Income",
     "company": "UBS",
     "url": "https://au.indeed.com/viewjob?jk=6ea6e31bafc617ca",
@@ -5998,5 +5992,11 @@
     "company": "Amazon Web Services",
     "url": "https://au.indeed.com/viewjob?jk=fa622d0543c1a78a",
     "scraped_at": "2026-12-16T09:01:51.901311"
+  },
+  {
+    "title": "Software Engineer, Geo Software Development Acceleration",
+    "company": "Google",
+    "url": "https://au.indeed.com/viewjob?jk=6147c5e05a120363",
+    "scraped_at": "2026-12-16T20:35:45.836352"
   }
 ]
