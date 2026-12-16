@@ -1,17 +1,5 @@
 [
   {
-    "title": "Automation & Lifecycle Specialist",
-    "company": "Heidi",
-    "url": "https://au.indeed.com/viewjob?jk=d8b10c7525f9ed26",
-    "scraped_at": "2026-09-02T15:38:05.748572"
-  },
-  {
-    "title": "Product Manager, Clinical Trials",
-    "company": "Heidi",
-    "url": "https://au.indeed.com/viewjob?jk=3d3f338615928431",
-    "scraped_at": "2026-09-02T15:38:05.750090"
-  },
-  {
     "title": "Sales Enablement Manager (Armis)",
     "company": "ServiceNow",
     "url": "https://au.indeed.com/viewjob?jk=ad4b920e7dbf5781",
@@ -5998,5 +5986,17 @@
     "company": "Edupathway",
     "url": "https://au.indeed.com/viewjob?jk=f73b3d1a603de4cf",
     "scraped_at": "2026-12-15T17:39:55.900955"
+  },
+  {
+    "title": "Associate Data Scientist, Optimisation",
+    "company": "GrainCorp",
+    "url": "https://au.indeed.com/viewjob?jk=ced4eac376ec2b03",
+    "scraped_at": "2026-12-16T09:01:51.881370"
+  },
+  {
+    "title": "Procurement Ops Specialist, DCSP",
+    "company": "Amazon Web Services",
+    "url": "https://au.indeed.com/viewjob?jk=fa622d0543c1a78a",
+    "scraped_at": "2026-12-16T09:01:51.901311"
   }
 ]
