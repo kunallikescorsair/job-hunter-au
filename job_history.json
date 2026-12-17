@@ -1,35 +1,5 @@
 [
   {
-    "title": "Data Engineer",
-    "company": "Tata Consultancy Services (TCS)",
-    "url": "https://au.indeed.com/viewjob?jk=34ef0edeed059b34",
-    "scraped_at": "2026-09-02T15:38:05.769111"
-  },
-  {
-    "title": "Database Engineer (PostgreSQL DBA)",
-    "company": "Delivery Centric",
-    "url": "https://au.indeed.com/viewjob?jk=5828e7158fb15ecf",
-    "scraped_at": "2026-09-02T15:38:05.774346"
-  },
-  {
-    "title": "Summer Internship - Data Science",
-    "company": "M\u00fcnchener R\u00fcckversicherungs-Gesellschaft",
-    "url": "https://au.indeed.com/viewjob?jk=5996a466f0a3aa46",
-    "scraped_at": "2026-09-02T19:06:17.238101"
-  },
-  {
-    "title": "AI Analyst",
-    "company": "ELMO Software",
-    "url": "https://au.indeed.com/viewjob?jk=b26052097a45e1a8",
-    "scraped_at": "2026-09-02T19:06:17.260270"
-  },
-  {
-    "title": "Commission Analyst \u2013 Fixed Term Contractor (6 months)",
-    "company": "Fiserv",
-    "url": "https://au.indeed.com/viewjob?jk=43ee97783a319e88",
-    "scraped_at": "2026-09-02T19:06:17.267914"
-  },
-  {
     "title": "Software Engineer",
     "company": "Secure Code Warrior",
     "url": "https://au.indeed.com/viewjob?jk=2b695c7367000aaf",
@@ -5998,5 +5968,35 @@
     "company": "Urbis",
     "url": "https://au.indeed.com/viewjob?jk=ffc7c7f5bbf2fd7c",
     "scraped_at": "2026-12-17T03:55:27.483471"
+  },
+  {
+    "title": "Data & AI Governance Analyst - Membership Excellence",
+    "company": "Avant",
+    "url": "https://au.indeed.com/viewjob?jk=699d068fc005115f",
+    "scraped_at": "2026-12-17T10:42:01.146539"
+  },
+  {
+    "title": "Graduate Performance Analyst",
+    "company": "Transit Systems NSW",
+    "url": "https://au.indeed.com/viewjob?jk=e90ad36f1b3f0c3c",
+    "scraped_at": "2026-12-17T10:42:01.149955"
+  },
+  {
+    "title": "Buyers Assistant (Allocation Analyst)",
+    "company": "The TJX Companies, Inc.",
+    "url": "https://au.indeed.com/viewjob?jk=26283dc6a880b11f",
+    "scraped_at": "2026-12-17T10:42:01.151056"
+  },
+  {
+    "title": "Business Analyst - Australian Tax",
+    "company": "Avaloq",
+    "url": "https://au.indeed.com/viewjob?jk=09d77ffdb183a81e",
+    "scraped_at": "2026-12-17T10:42:01.153202"
+  },
+  {
+    "title": "Data Analytics Specialist",
+    "company": "Duxxel",
+    "url": "https://au.indeed.com/viewjob?jk=fbed435cfb884219",
+    "scraped_at": "2026-12-17T10:42:01.155005"
   }
 ]
