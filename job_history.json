@@ -1,17 +1,5 @@
 [
   {
-    "title": "Software Engineer",
-    "company": "Secure Code Warrior",
-    "url": "https://au.indeed.com/viewjob?jk=2b695c7367000aaf",
-    "scraped_at": "2026-09-02T22:10:00.583967"
-  },
-  {
-    "title": "Solutions Consultant - ANZ",
-    "company": "Emplifi",
-    "url": "https://au.indeed.com/viewjob?jk=025dc70fe64eee49",
-    "scraped_at": "2026-09-02T22:10:00.597891"
-  },
-  {
     "title": "Account Executive, Enterprise - Financial Services",
     "company": "Braze",
     "url": "https://au.indeed.com/viewjob?jk=68c11a426f91d33c",
@@ -5998,5 +5986,17 @@
     "company": "Duxxel",
     "url": "https://au.indeed.com/viewjob?jk=fbed435cfb884219",
     "scraped_at": "2026-12-17T10:42:01.155005"
+  },
+  {
+    "title": "AI Researcher (100% remote - Worldwide)",
+    "company": "Tether Operations Limited",
+    "url": "https://au.indeed.com/viewjob?jk=8c64e47850a6e315",
+    "scraped_at": "2026-12-17T17:27:03.590783"
+  },
+  {
+    "title": "Forward Deployed Engineers",
+    "company": "WattleCore Technologies Pty Ltd",
+    "url": "https://au.indeed.com/viewjob?jk=3dd435d75610287c",
+    "scraped_at": "2026-12-17T17:27:03.593357"
   }
 ]
