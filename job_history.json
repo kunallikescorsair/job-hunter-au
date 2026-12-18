@@ -1,11 +1,5 @@
 [
   {
-    "title": "Account Executive, Enterprise - Financial Services",
-    "company": "Braze",
-    "url": "https://au.indeed.com/viewjob?jk=68c11a426f91d33c",
-    "scraped_at": "2026-09-03T02:05:19.281588"
-  },
-  {
     "title": "Software Engineer, Internet Edge Services",
     "company": "Amazon Web Services",
     "url": "https://au.indeed.com/viewjob?jk=6bc2071aff7d3887",
@@ -5998,5 +5992,11 @@
     "company": "WattleCore Technologies Pty Ltd",
     "url": "https://au.indeed.com/viewjob?jk=3dd435d75610287c",
     "scraped_at": "2026-12-17T17:27:03.593357"
+  },
+  {
+    "title": "Data Center IT Operations Technician, Data Center Operations",
+    "company": "Amazon.com",
+    "url": "https://au.indeed.com/viewjob?jk=0916eda21e3af394",
+    "scraped_at": "2026-12-18T03:14:06.216937"
   }
 ]
