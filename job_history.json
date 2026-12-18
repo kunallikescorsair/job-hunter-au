@@ -1,11 +1,5 @@
 [
   {
-    "title": "Software Engineer, Internet Edge Services",
-    "company": "Amazon Web Services",
-    "url": "https://au.indeed.com/viewjob?jk=6bc2071aff7d3887",
-    "scraped_at": "2026-09-03T02:05:19.286933"
-  },
-  {
     "title": "Software Development Engineer, GCNA-D",
     "company": "Amazon Web Services",
     "url": "https://au.indeed.com/viewjob?jk=8f8d63bb601bbb35",
@@ -5998,5 +5992,11 @@
     "company": "Amazon.com",
     "url": "https://au.indeed.com/viewjob?jk=0916eda21e3af394",
     "scraped_at": "2026-12-18T03:14:06.216937"
+  },
+  {
+    "title": "Investment Analyst",
+    "company": "Richmond Bridge",
+    "url": "https://au.indeed.com/viewjob?jk=1d648eb80ec2db30",
+    "scraped_at": "2026-12-18T17:06:28.991922"
   }
 ]
