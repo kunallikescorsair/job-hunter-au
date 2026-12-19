@@ -1,11 +1,5 @@
 [
   {
-    "title": "Software Development Engineer, GCNA-D",
-    "company": "Amazon Web Services",
-    "url": "https://au.indeed.com/viewjob?jk=8f8d63bb601bbb35",
-    "scraped_at": "2026-09-03T02:05:19.292798"
-  },
-  {
     "title": "Analytics Solutions Developer",
     "company": "Macquarie Group",
     "url": "https://au.indeed.com/viewjob?jk=194b3c0849d2380c",
@@ -5998,5 +5992,11 @@
     "company": "Richmond Bridge",
     "url": "https://au.indeed.com/viewjob?jk=1d648eb80ec2db30",
     "scraped_at": "2026-12-18T17:06:28.991922"
+  },
+  {
+    "title": "Junior Forward Deployed Engineer",
+    "company": "Azlar AI",
+    "url": "https://au.indeed.com/viewjob?jk=d5e2efef38cc056d",
+    "scraped_at": "2026-12-19T09:45:06.956112"
   }
 ]
