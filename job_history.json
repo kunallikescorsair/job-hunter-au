@@ -1,11 +1,5 @@
 [
   {
-    "title": "Competitive Intelligence Analyst - Data Solutions",
-    "company": "Qlik",
-    "url": "https://au.indeed.com/viewjob?jk=815a9e8b14dd5b02",
-    "scraped_at": "2026-09-03T08:24:56.348527"
-  },
-  {
     "title": "Inside Account Executive, Strategic Acquisition",
     "company": "Cisco",
     "url": "https://au.indeed.com/viewjob?jk=f28bf1858d599a77",
@@ -5998,5 +5992,11 @@
     "company": "TikTok",
     "url": "https://au.indeed.com/viewjob?jk=fe050e2cd287f861",
     "scraped_at": "2026-12-19T16:16:15.235672"
+  },
+  {
+    "title": "Data Center Technical Operations Engineer",
+    "company": "Amazon.com",
+    "url": "https://au.indeed.com/viewjob?jk=b8f78fe2f2d9cfa6",
+    "scraped_at": "2026-12-20T02:51:53.738841"
   }
 ]
