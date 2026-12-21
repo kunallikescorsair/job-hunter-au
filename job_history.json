@@ -1,35 +1,5 @@
 [
   {
-    "title": "Inside Account Executive, Strategic Acquisition",
-    "company": "Cisco",
-    "url": "https://au.indeed.com/viewjob?jk=f28bf1858d599a77",
-    "scraped_at": "2026-09-03T08:24:56.349897"
-  },
-  {
-    "title": "Specialist UI Designer",
-    "company": "Commonwealth Bank of Australia",
-    "url": "https://au.indeed.com/viewjob?jk=853a55dbe3d03ded",
-    "scraped_at": "2026-09-03T08:24:56.351098"
-  },
-  {
-    "title": "Software Developer - .Net / C# / MS SQL Server",
-    "company": "KION Group",
-    "url": "https://au.indeed.com/viewjob?jk=f03d57d16ef0f932",
-    "scraped_at": "2026-09-03T08:24:56.353355"
-  },
-  {
-    "title": "Data Center Ops Specialist",
-    "company": "NTT DATA",
-    "url": "https://au.indeed.com/viewjob?jk=b3406f83187ba8c3",
-    "scraped_at": "2026-09-03T08:24:56.354008"
-  },
-  {
-    "title": "Lead Site Reliability Engineer",
-    "company": "Heidi",
-    "url": "https://au.indeed.com/viewjob?jk=4f1cb94a56903446",
-    "scraped_at": "2026-09-03T08:24:56.361296"
-  },
-  {
     "title": "Snr Cost Mgt & Estimating Analyst",
     "company": "Transport for NSW",
     "url": "https://au.indeed.com/viewjob?jk=17b351df32c42baa",
@@ -5998,5 +5968,35 @@
     "company": "Amazon.com",
     "url": "https://au.indeed.com/viewjob?jk=b8f78fe2f2d9cfa6",
     "scraped_at": "2026-12-20T02:51:53.738841"
+  },
+  {
+    "title": "Transfusion Scientist",
+    "company": "Australian Red Cross Lifeblood",
+    "url": "https://au.indeed.com/viewjob?jk=1d2ac7ab78344b09",
+    "scraped_at": "2026-12-21T11:22:20.691100"
+  },
+  {
+    "title": "AI and Automation Engineer",
+    "company": "Equifax",
+    "url": "https://au.indeed.com/viewjob?jk=f6cf38b0c1b5874e",
+    "scraped_at": "2026-12-21T11:22:20.697710"
+  },
+  {
+    "title": "Data Business Analyst",
+    "company": "FinXL",
+    "url": "https://au.indeed.com/viewjob?jk=decf280af617a720",
+    "scraped_at": "2026-12-21T11:22:20.703954"
+  },
+  {
+    "title": "Graduate Software & Data Engineer",
+    "company": "Assystem",
+    "url": "https://au.indeed.com/viewjob?jk=9250b97f3ec29dd7",
+    "scraped_at": "2026-12-21T11:22:20.715111"
+  },
+  {
+    "title": "Graduate Engineer",
+    "company": "Fulton Hogan",
+    "url": "https://au.indeed.com/viewjob?jk=fd5a74c44a6cdb35",
+    "scraped_at": "2026-12-21T11:22:20.716499"
   }
 ]
