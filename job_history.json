@@ -1,17 +1,5 @@
 [
   {
-    "title": "Snr Cost Mgt & Estimating Analyst",
-    "company": "Transport for NSW",
-    "url": "https://au.indeed.com/viewjob?jk=17b351df32c42baa",
-    "scraped_at": "2026-09-03T08:24:56.363569"
-  },
-  {
-    "title": "Data Engineer",
-    "company": "Australian Payments Plus",
-    "url": "https://au.indeed.com/viewjob?jk=822c051412ef42cc",
-    "scraped_at": "2026-09-03T08:24:56.369271"
-  },
-  {
     "title": "Product Manager",
     "company": "Macquarie Group",
     "url": "https://au.indeed.com/viewjob?jk=b2771b60f3e7a61e",
@@ -5998,5 +5986,17 @@
     "company": "Fulton Hogan",
     "url": "https://au.indeed.com/viewjob?jk=fd5a74c44a6cdb35",
     "scraped_at": "2026-12-21T11:22:20.716499"
+  },
+  {
+    "title": "Graduate, Finance Data Analytics",
+    "company": "Fujitsu",
+    "url": "https://au.indeed.com/viewjob?jk=c89fbec4de7ef847",
+    "scraped_at": "2026-12-21T20:35:48.684434"
+  },
+  {
+    "title": "Process Engineer - Battery Materials",
+    "company": "Sicona Battery Technologies",
+    "url": "https://au.indeed.com/viewjob?jk=cec439d3137c492d",
+    "scraped_at": "2026-12-21T20:35:48.690111"
   }
 ]
