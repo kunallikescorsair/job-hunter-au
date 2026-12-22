@@ -1,29 +1,5 @@
 [
   {
-    "title": "Systems Security Engineer",
-    "company": "HUB24",
-    "url": "https://au.indeed.com/viewjob?jk=6a5e9ee2934aefa0",
-    "scraped_at": "2026-09-03T08:24:56.377566"
-  },
-  {
-    "title": "Maintenance Coordinator",
-    "company": "AirTrunk",
-    "url": "https://au.indeed.com/viewjob?jk=b497874778740008",
-    "scraped_at": "2026-09-03T08:24:56.382435"
-  },
-  {
-    "title": "Performance & Creative Marketer (Part-Time)",
-    "company": "Landmark Group",
-    "url": "https://au.indeed.com/viewjob?jk=1c2a74653664f6a2",
-    "scraped_at": "2026-09-03T08:24:56.384459"
-  },
-  {
-    "title": "Research Fellow in Multi-Omics Data Science",
-    "company": "University of Sydney",
-    "url": "https://au.indeed.com/viewjob?jk=6473baa20c2d8b49",
-    "scraped_at": "2026-09-03T15:29:05.760532"
-  },
-  {
     "title": "Front Office .NET/C# Engineer",
     "company": "Macquarie Group",
     "url": "https://au.indeed.com/viewjob?jk=3a00762de61f50c8",
@@ -5998,5 +5974,29 @@
     "company": "Re-Leased",
     "url": "https://au.indeed.com/viewjob?jk=a2fdde670bd65c62",
     "scraped_at": "2026-12-22T04:53:06.428348"
+  },
+  {
+    "title": "Security Consultant",
+    "company": "World Wide Technology",
+    "url": "https://au.indeed.com/viewjob?jk=34ffb39b78b906d8",
+    "scraped_at": "2026-12-22T15:25:29.525672"
+  },
+  {
+    "title": "People Systems & Data Analyst",
+    "company": "Vinarchy",
+    "url": "https://au.indeed.com/viewjob?jk=5abad48fb9777dc2",
+    "scraped_at": "2026-12-22T15:25:29.530433"
+  },
+  {
+    "title": "Site Reliability Engineer",
+    "company": "Coates Group",
+    "url": "https://au.indeed.com/viewjob?jk=60ab164a39a3ac2d",
+    "scraped_at": "2026-12-22T15:25:29.542036"
+  },
+  {
+    "title": "Graduate Software & Data Engineer",
+    "company": "Assystem",
+    "url": "https://au.indeed.com/viewjob?jk=328d76b89e2ca489",
+    "scraped_at": "2026-12-22T15:25:29.544586"
   }
 ]
