@@ -1,11 +1,5 @@
 [
   {
-    "title": "Front Office .NET/C# Engineer",
-    "company": "Macquarie Group",
-    "url": "https://au.indeed.com/viewjob?jk=3a00762de61f50c8",
-    "scraped_at": "2026-09-03T15:29:05.767994"
-  },
-  {
     "title": "Cloud Endpoint Solution Engineer",
     "company": "Microsoft",
     "url": "https://au.indeed.com/viewjob?jk=443b04b2f48ca9eb",
@@ -5998,5 +5992,11 @@
     "company": "Assystem",
     "url": "https://au.indeed.com/viewjob?jk=328d76b89e2ca489",
     "scraped_at": "2026-12-22T15:25:29.544586"
+  },
+  {
+    "title": "Cyber Threat Intelligence (Cti) Analyst",
+    "company": "Tata Consultancy Services (TCS)",
+    "url": "https://au.indeed.com/viewjob?jk=6199e87f9d520317",
+    "scraped_at": "2026-12-22T21:10:20.247357"
   }
 ]
