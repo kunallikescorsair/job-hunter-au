@@ -1,23 +1,5 @@
 [
   {
-    "title": "Drafter - Civil (Renewable Energy and Utility Projects)",
-    "company": "Consolidated Power Projects Australia",
-    "url": "https://au.indeed.com/viewjob?jk=204b3aaec876bfc9",
-    "scraped_at": "2026-09-03T18:59:15.990454"
-  },
-  {
-    "title": "Strategic Writer",
-    "company": "Sourceo",
-    "url": "https://au.indeed.com/viewjob?jk=419e594a41f3af88",
-    "scraped_at": "2026-09-03T18:59:15.998437"
-  },
-  {
-    "title": "DevSecOps Engineer",
-    "company": "Transport for NSW",
-    "url": "https://au.indeed.com/viewjob?jk=aa77668e65ed9a3d",
-    "scraped_at": "2026-09-03T18:59:16.012970"
-  },
-  {
     "title": "Junior Backend Engineer, Java - Web 3 Wallet",
     "company": "Binance",
     "url": "https://au.indeed.com/viewjob?jk=4f139d5aa4ad10e3",
@@ -5998,5 +5980,23 @@
     "company": "Vertiv",
     "url": "https://au.indeed.com/viewjob?jk=c68c15deb0298472",
     "scraped_at": "2026-12-23T04:01:46.173878"
+  },
+  {
+    "title": "Operations Analyst",
+    "company": "Ebury",
+    "url": "https://au.indeed.com/viewjob?jk=4342dd5d16633342",
+    "scraped_at": "2026-12-23T15:21:19.665812"
+  },
+  {
+    "title": "Financial Control & Transformation Analyst",
+    "company": "ISS World",
+    "url": "https://au.indeed.com/viewjob?jk=a5c64e5ec57fdb72",
+    "scraped_at": "2026-12-23T15:21:19.671721"
+  },
+  {
+    "title": "Analysis Platform Engineer",
+    "company": "Syenta",
+    "url": "https://au.indeed.com/viewjob?jk=3a00876621781a55",
+    "scraped_at": "2026-12-23T15:21:19.678302"
   }
 ]
