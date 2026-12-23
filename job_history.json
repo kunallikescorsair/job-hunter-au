@@ -1,17 +1,5 @@
 [
   {
-    "title": "Cloud Endpoint Solution Engineer",
-    "company": "Microsoft",
-    "url": "https://au.indeed.com/viewjob?jk=443b04b2f48ca9eb",
-    "scraped_at": "2026-09-03T15:29:05.768778"
-  },
-  {
-    "title": "ANZ Business Project Coordinator",
-    "company": "Baxter",
-    "url": "https://au.indeed.com/viewjob?jk=fc6f12498b2cda5e",
-    "scraped_at": "2026-09-03T15:29:05.783890"
-  },
-  {
     "title": "Drafter - Civil (Renewable Energy and Utility Projects)",
     "company": "Consolidated Power Projects Australia",
     "url": "https://au.indeed.com/viewjob?jk=204b3aaec876bfc9",
@@ -5998,5 +5986,17 @@
     "company": "Tata Consultancy Services (TCS)",
     "url": "https://au.indeed.com/viewjob?jk=6199e87f9d520317",
     "scraped_at": "2026-12-22T21:10:20.247357"
+  },
+  {
+    "title": "Data Engineer (Consultant)",
+    "company": "Intelligen Group",
+    "url": "https://au.indeed.com/viewjob?jk=6e6eebf3a3acf443",
+    "scraped_at": "2026-12-23T04:01:46.170306"
+  },
+  {
+    "title": "Graduate Electrical Engineer",
+    "company": "Vertiv",
+    "url": "https://au.indeed.com/viewjob?jk=c68c15deb0298472",
+    "scraped_at": "2026-12-23T04:01:46.173878"
   }
 ]
