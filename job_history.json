@@ -1,17 +1,5 @@
 [
   {
-    "title": "Software Engineer",
-    "company": "Amazon Web Services",
-    "url": "https://au.indeed.com/viewjob?jk=e2fb7791680f88de",
-    "scraped_at": "2026-09-03T18:59:16.017945"
-  },
-  {
-    "title": "Performance & Creative Marketer (Part-Time)",
-    "company": "Employment Hero",
-    "url": "https://au.indeed.com/viewjob?jk=abd3a112039c600e",
-    "scraped_at": "2026-09-03T18:59:16.021868"
-  },
-  {
     "title": "Strategic Cloud Engineer, Platform and AI Infrastructure",
     "company": "Sourceo",
     "url": "https://au.indeed.com/viewjob?jk=08a92fb3bec201db",
@@ -5998,5 +5986,17 @@
     "company": "Kasada",
     "url": "https://au.indeed.com/viewjob?jk=5ad272b3bbb5b374",
     "scraped_at": "2026-12-24T04:08:22.306906"
+  },
+  {
+    "title": "Applied AI Data Scientist",
+    "company": "AstraZeneca",
+    "url": "https://au.indeed.com/viewjob?jk=97423526116a236c",
+    "scraped_at": "2026-12-24T15:15:17.608647"
+  },
+  {
+    "title": "Ally Fashion - Data Analyst - Sydney, NSW",
+    "company": "Ally Fashion",
+    "url": "https://au.indeed.com/viewjob?jk=cabd202379da82f6",
+    "scraped_at": "2026-12-24T15:15:17.633194"
   }
 ]
