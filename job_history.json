@@ -1,11 +1,5 @@
 [
   {
-    "title": "Junior Backend Engineer, Java - Web 3 Wallet",
-    "company": "Binance",
-    "url": "https://au.indeed.com/viewjob?jk=4f139d5aa4ad10e3",
-    "scraped_at": "2026-09-03T18:59:16.013959"
-  },
-  {
     "title": "Software Engineer",
     "company": "Amazon Web Services",
     "url": "https://au.indeed.com/viewjob?jk=e2fb7791680f88de",
@@ -5998,5 +5992,11 @@
     "company": "Syenta",
     "url": "https://au.indeed.com/viewjob?jk=3a00876621781a55",
     "scraped_at": "2026-12-23T15:21:19.678302"
+  },
+  {
+    "title": "Fraud Operations Analyst",
+    "company": "Kasada",
+    "url": "https://au.indeed.com/viewjob?jk=5ad272b3bbb5b374",
+    "scraped_at": "2026-12-24T04:08:22.306906"
   }
 ]
